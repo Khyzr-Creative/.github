@@ -13,5 +13,8 @@ This is the GitHub home of khyzr's creative department: the brand, its design sy
 
 | | |
 |---|---|
+| khyzr | https://khyzr.com |
+| khyzr.ai | https://khyzr.ai |
+| khyzr.studio | https://khyzr.studio |
 | The brand and the design system | https://khyzr-creative.github.io/design-system/ |
 | Questions about the brand | [cisco@khyzr.com](mailto:cisco@khyzr.com) |
